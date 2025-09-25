@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Principal.java&apos; to &apos;Encapsulamiento_Taller7Matricula/src/Principal&apos;&#x0A;- Original project: &apos;Taller7_4&apos;&#x0A;- Destination element: &apos;Encapsulamiento_Taller7Matricula/src/Principal&apos;&#x0A;- Original element: &apos;Principal.Principal.java&apos;" description="Copy compilation unit" destination="=Encapsulamiento_Taller7Matricula/src&lt;Principal" element1="/src&lt;Principal{Principal.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1674170488484" units="1" version="1.0"/>
+</session>
